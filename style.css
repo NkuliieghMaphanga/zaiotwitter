@@ -1,0 +1,255 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    padding:20px;
+    border-right:1px solid #2f3336;
+    position:sticky;
+    top:0;
+    height:100vh;
+}
+
+.logo{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+nav{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:1.3rem;
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.post-btn{
+    width:100%;
+    margin-top:30px;
+    padding:14px;
+    border:none;
+    border-radius:40px;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.profile-card{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:40px;
+}
+
+.avatar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#6abf4b;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.small{
+    width:40px;
+    height:40px;
+}
+
+/* Feed */
+
+.feed{
+    flex:1;
+    border-right:1px solid #2f3336;
+}
+
+.feed-header{
+    display:flex;
+    justify-content:space-around;
+    padding:18px;
+    border-bottom:1px solid #2f3336;
+    font-weight:bold;
+}
+
+.feed-header h3:first-child{
+    border-bottom:3px solid #1d9bf0;
+    padding-bottom:12px;
+}
+
+.tweet-box{
+    display:flex;
+    gap:15px;
+    padding:20px;
+    border-bottom:1px solid #2f3336;
+}
+
+.tweet-input{
+    flex:1;
+}
+
+.tweet-input input{
+    width:100%;
+    background:none;
+    border:none;
+    outline:none;
+    color:white;
+    font-size:1.3rem;
+    padding:10px 0;
+}
+
+.tweet-actions{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:20px;
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+    color:#1d9bf0;
+}
+
+.tweet-actions button{
+    background:#1d9bf0;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.show-posts{
+    text-align:center;
+    padding:15px;
+    color:#1d9bf0;
+    border-bottom:1px solid #2f3336;
+}
+
+.tweet{
+    padding:20px;
+}
+
+.tweet-top{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.tweet-top span{
+    color:#71767b;
+}
+
+.tweet p{
+    margin:15px 0;
+}
+
+.tweet img{
+    width:100%;
+    border-radius:20px;
+}
+.tweet-header img {
+    width:20px;
+    height:30px;
+    position:relative;
+}
+/* Right Sidebar */
+
+.right-sidebar{
+    width:350px;
+    padding:20px;
+}
+
+.search-box input{
+    width:100%;
+    padding:15px;
+    border-radius:30px;
+    border:1px solid #2f3336;
+    background:#000;
+    color:white;
+}
+
+.premium-card,
+.news-card{
+    margin-top:20px;
+    border:1px solid #2f3336;
+    border-radius:20px;
+    padding:20px;
+}
+
+.premium-card h2,
+.news-card h2{
+    margin-bottom:15px;
+}
+
+.premium-card button{
+    margin-top:15px;
+    background:#1d9bf0;
+    border:none;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.news-item{
+    margin-bottom:20px;
+}
+
+.news-item span{
+    color:#71767b;
+    font-size:0.9rem;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .right-sidebar{
+        display:none;
+    }
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:80px;
+    }
+
+    nav a{
+        font-size:0;
+    }
+
+    nav a i{
+        font-size:1.4rem;
+    }
+
+    .profile-card{
+        display:none;
+    }
+}
