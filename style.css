@@ -5,10 +5,57 @@
     font-family:Arial, Helvetica, sans-serif;
 }
 
-body{
-    background:#000;
-    color:white;
+/* Light Mode (Default) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --card-color: #ffffff;
+    --border-color:#dcdcdc;
+    --input-bg:#ffffff;
+    --input-text:#000000;
 }
+
+/* Dark Mode */
+.dark-mode {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --card-color: #000000;
+    --border-color: #2f3336;
+    --input-bg: #000000;
+    --input-text: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.card,
+.sidebar {
+     width:260px;
+    padding:20px;
+    border-right:1px solid var(--border-color);
+    background-color: var(--bg-color);
+    position:sticky;
+    top:0;
+    height:100vh;
+ }
+.right-sidebar {
+    background-color: var(--card-color);
+    transition: all 0.3s ease;
+}
+
+#theme-toggle {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    position:relative;
+    top:10px;
+}
+
 
 .container{
     display:flex;
@@ -20,7 +67,7 @@ body{
 .sidebar{
     width:260px;
     padding:20px;
-    border-right:1px solid #2f3336;
+    border-right:1px solid var(--border-color);
     position:sticky;
     top:0;
     height:100vh;
@@ -38,7 +85,7 @@ nav{
 }
 
 nav a{
-    color:white;
+    color: var(--text-color);
     text-decoration:none;
     font-size:1.3rem;
     display:flex;
@@ -56,6 +103,8 @@ nav a{
     font-weight:bold;
     cursor:pointer;
 }
+
+
 
 .profile-card{
     display:flex;
@@ -84,14 +133,14 @@ nav a{
 
 .feed{
     flex:1;
-    border-right:1px solid #2f3336;
+    border-right:1px solid var(--border-color);
 }
 
 .feed-header{
     display:flex;
     justify-content:space-around;
     padding:18px;
-    border-bottom:1px solid #2f3336;
+    border-bottom:1px solid var(--border-color);
     font-weight:bold;
 }
 
@@ -104,11 +153,17 @@ nav a{
     display:flex;
     gap:15px;
     padding:20px;
-    border-bottom:1px solid #2f3336;
+    border-bottom:1px solid var(--border-color);
 }
 
 .tweet-input{
-    flex:1;
+    width:100%;
+    background:none;
+    border:none;
+    outline:none;
+    color: var(--input-text);
+    font-size:1.3rem;
+    padding:10px 0;
 }
 
 .tweet-input input{
@@ -148,7 +203,7 @@ nav a{
     text-align:center;
     padding:15px;
     color:#1d9bf0;
-    border-bottom:1px solid #2f3336;
+    border-bottom:1px solid var(--border-color);
 }
 
 .tweet{
@@ -189,15 +244,17 @@ nav a{
     width:100%;
     padding:15px;
     border-radius:30px;
-    border:1px solid #2f3336;
-    background:#000;
-    color:white;
+    border:1px solid var(--border-color);
+    background:var(--input-bg);
+    color:var(--input-text);
 }
 
 .premium-card,
+.trending-card,
+.tweet
 .news-card{
     margin-top:20px;
-    border:1px solid #2f3336;
+    border:1px solid var(--border-color);
     border-radius:20px;
     padding:20px;
 }
@@ -222,6 +279,15 @@ nav a{
 }
 
 .news-item span{
+    color:#71767b;
+    font-size:0.9rem;
+}
+
+.trending-item{
+    margin-bottom:20px;
+}
+
+.trending-item span{
     color:#71767b;
     font-size:0.9rem;
 }

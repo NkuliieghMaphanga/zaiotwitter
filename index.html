@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>X Clone</title>
+    <link rel="icon" type="" href="./asserts/banner/favicon.svg">
     <link rel="stylesheet" href="style.css">
 
     <!-- Font Awesome -->
@@ -15,21 +16,25 @@
     <div class="container">
 
         <!-- LEFT SIDEBAR -->
-        <aside class="sidebar">
             <div class="logo">
-                <i class="fa-brands fa-x-twitter"></i>
+                <a href="login.html">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
             </div>
 
             <nav>
                 <a href="#"><i class="fa-solid fa-house"></i> Home</a>
-                <a href="#"><i class="fa-solid fa-magnifying-glass"></i> Explore</a>
+                <a href="explore.html"><i class="fa-solid fa-magnifying-glass"></i> Explore</a>
                 <a href="#"><i class="fa-regular fa-bell"></i> Notifications</a>
                 <a href="#"><i class="fa-regular fa-user"></i> Profile</a>
                 <a href="#"><i class="fa-regular fa-envelope"></i> Messages</a>
                 <a href="#"><i class="fa-solid fa-ellipsis"></i> More</a>
             </nav>
 
-            <button class="post-btn">Post</button>
+            <button class="post-btn" id="tweet-btn">Post</button>
+            <div>
+            <button id="theme-toggle">Dark Mode</button>
+            </div>
 
             <div class="profile-card">
                 <div class="avatar">N</div>
@@ -73,7 +78,6 @@
             <!-- Tweet Card -->
 <div class="tweet">
     <div class="tweet-top">
-        <div class="avatar small">E</div>
 
         <div class="tweet-info">
             <div class="tweet-header">
@@ -91,48 +95,104 @@
         </div>
     </div>
 </div>
+
+  <div class="tweet-stats">
+    <i class="fa-regular fa-comment"></i>
+    <i class="fa-solid fa-retweet"></i>
+    <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-chart-simple"></i>
+</div>
         </main>
 
         <!-- RIGHT SIDEBAR -->
-        <aside class="right-sidebar">
+<aside class="right-sidebar">
 
-            <div class="search-box">
-                <input type="text" placeholder="Search">
-            </div>
+    <div class="search-box">
+        <input type="text"  id="tweet-input" placeholder="What's happening?">
+    </div>
 
-            <div class="premium-card">
-                <h2>Subscribe to Premium</h2>
-                <p>
-                    Get rid of ads, boost your replies,
-                    and unlock premium features.
-                </p>
+    <!-- Premium Card -->
+    <div class="premium-card">
+        <h2>Subscribe to Premium</h2>
+        <p>
+            Get rid of ads, boost your replies,
+            and unlock premium features.
+        </p>
 
-                <button>Subscribe</button>
-            </div>
+        <button>Subscribe</button>
+    </div>
 
-            <div class="news-card">
-                <h2>Today's News</h2>
+    <!-- News Card -->
+    <div class="news-card">
 
-                <div class="news-item">
-                    <h4>Tottenham close to signing Sandro Tonali</h4>
-                    <span>Trending · Sports</span>
-                </div>
+        <div class="news-item">
+            <h2>Today's News</h2>
+        </div>
 
-                <div class="news-item">
-                    <h4>Naomi Osaka stuns Wimbledon crowd</h4>
-                    <span>Sports · 14K posts</span>
-                </div>
+        <div class="news-item">
+            <h4>Tottenham close to signing Sandro Tonali</h4>
+            <span>Trending · Sports</span>
+        </div>
 
-                <div class="news-item">
-                    <h4>Chelsea signs Italian defender</h4>
-                    <span>Sports · 21K posts</span>
-                </div>
+        <div class="news-item">
+            <h4>Naomi Osaka stuns Wimbledon crowd</h4>
+            <span>Sports · 14K posts</span>
+        </div>
 
-            </div>
+        <div class="news-item">
+            <h4>Chelsea signs Italian defender</h4>
+            <span>Sports · 21K posts</span>
+        </div>
 
-        </aside>
+        <div class="news-item">
+            <h4>New AI tool revolutionizes content creation</h4>
+            <span>Technology · 8K posts</span>
+        </div>
 
     </div>
 
+    <!-- Trending Card -->
+    <div class="trending-card">
+
+        <div class="trending-item">
+            <h3>Trending</h3>
+        </div>
+
+        <div class="trending-item">
+            <h4>#AIRevolution</h4>
+            <span>Technology · 12K posts</span>
+        </div>
+
+        <div class="trending-item">
+            <h4>#ClimateAction</h4>
+            <span>Environment · 9K posts</span>
+        </div>
+
+        <div class="trending-item">
+            <h4>#SpaceExploration</h4>
+            <span>Science · 15K posts</span>
+        </div>
+
+    </div>
+   <footer class="footer">
+    <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Careers</a>
+        <a href="#">Developers</a>
+        <a href="#">Advertising</a>
+        <a href="#">Settings</a>
+    </div>
+
+    <p>&copy; 2026 X Clone by Nonkululeko. All rights reserved.</p>
+</footer>
+</aside>
+
+    </div>
+<script src="script.js"></script>
 </body>
 </html>
