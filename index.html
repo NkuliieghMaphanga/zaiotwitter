@@ -4,195 +4,319 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>X Clone</title>
-    <link rel="icon" type="" href="./asserts/banner/favicon.svg">
+
+    <link rel="icon" href="./asserts/banner/favicon.svg">
+
     <link rel="stylesheet" href="style.css">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <!-- LEFT SIDEBAR -->
-            <div class="logo">
-                <a href="login.html">
-                    <i class="fa-brands fa-x-twitter"></i>
-                </a>
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <a href="login.html">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+        </div>
+
+        <nav>
+
+            <a href="#" class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="explore.html">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Explore</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-bell"></i>
+                <span>Notifications</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-envelope"></i>
+                <span>Messages</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-bookmark"></i>
+                <span>Bookmarks</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-ellipsis"></i>
+                <span>More</span>
+            </a>
+
+        </nav>
+
+        <button class="post-btn">
+            Post
+        </button>
+
+        <button id="theme-toggle">
+            🌙 Dark Mode
+        </button>
+
+        <div class="profile-card">
+
+            <div class="avatar">
+                N
             </div>
 
-            <nav>
-                <a href="#"><i class="fa-solid fa-house"></i> Home</a>
-                <a href="explore.html"><i class="fa-solid fa-magnifying-glass"></i> Explore</a>
-                <a href="#"><i class="fa-regular fa-bell"></i> Notifications</a>
-                <a href="#"><i class="fa-regular fa-user"></i> Profile</a>
-                <a href="#"><i class="fa-regular fa-envelope"></i> Messages</a>
-                <a href="#"><i class="fa-solid fa-ellipsis"></i> More</a>
-            </nav>
-
-            <button class="post-btn" id="tweet-btn">Post</button>
             <div>
-            <button id="theme-toggle">Dark Mode</button>
+                <h4>Nonkululeko</h4>
+                <p>@Nkulie_Maphanga</p>
             </div>
 
-            <div class="profile-card">
-                <div class="avatar">N</div>
-                <div>
-                    <h4>Nonkululeko</h4>
-                    <p>@Nkulie_Maphanga</p>
-                </div>
+        </div>
+
+    </aside>
+
+    <!-- CENTER FEED -->
+
+    <main class="feed">
+
+        <div class="feed-header">
+            <h3 class="active-tab">For You</h3>
+            <h3>Following</h3>
+        </div>
+
+        <!-- TWEET BOX -->
+
+        <div class="tweet-box">
+
+            <div class="avatar">
+                N
             </div>
-        </aside>
 
-        <!-- CENTER FEED -->
-        <main class="feed">
+            <div class="tweet-input">
 
-            <div class="feed-header">
-                <h3>For You</h3>
-                <h3>Following</h3>
-            </div>
+                <input
+                    type="text"
+                    id="tweet-input"
+                    placeholder="What's happening?">
 
-            <div class="tweet-box">
-                <div class="avatar">N</div>
+                <div class="tweet-actions">
 
-                <div class="tweet-input">
-                    <input type="text" placeholder="What's happening?">
-
-                    <div class="tweet-actions">
-                        <div class="icons">
-                            <i class="fa-regular fa-image"></i>
-                            <i class="fa-regular fa-face-smile"></i>
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-
-                        <button>Post</button>
+                    <div class="icons">
+                        <i class="fa-regular fa-image"></i>
+                        <i class="fa-regular fa-face-smile"></i>
+                        <i class="fa-solid fa-location-dot"></i>
                     </div>
+
+                    <button id="tweet-btn">
+                        Post
+                    </button>
+
                 </div>
+
             </div>
 
-            <div class="show-posts">
-                Show 35 posts
-            </div>
+        </div>
 
-            <!-- Tweet Card -->
-<div class="tweet">
-    <div class="tweet-top">
+        <div class="show-posts">
+            Show 35 Posts
+        </div>
 
-        <div class="tweet-info">
+        <!-- DYNAMIC TWEETS -->
+
+        <div id="tweet-feed"></div>
+
+        <!-- TWEET 1 -->
+
+        <div class="tweet">
+
             <div class="tweet-header">
+
                 <h4>KFC South Africa</h4>
-                <img src="./asserts/banner/image.svg" alt="Verified account">
+
+                <img
+                    src="./asserts/banner/favicon.svg"
+                    alt="Verified">
+
                 <span>@KFCSA</span>
+
             </div>
 
             <p>
-                Taste the rivalry between my spicy Prego and Chimichurri burgers
-                for just R54.90 each.
+                Taste the rivalry between our Spicy Prego and Chimichurri burgers
+                for only R54.90 each.
             </p>
 
-            <img src="./asserts/banner/add image.png" alt="KFC Ad" class="tweet-image">
+            <img
+                src="./asserts/banner/twitter image 1.jfif"
+                alt="KFC Promotion"
+                class="tweet-image">
+
+            <div class="tweet-stats">
+
+                <i class="fa-regular fa-comment"></i>
+
+                <i class="fa-solid fa-retweet"></i>
+
+                <i class="fa-regular fa-heart"></i>
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <i class="fa-regular fa-bookmark"></i>
+
+            </div>
+
         </div>
-    </div>
-</div>
 
-  <div class="tweet-stats">
-    <i class="fa-regular fa-comment"></i>
-    <i class="fa-solid fa-retweet"></i>
-    <i class="fa-regular fa-heart"></i>
-    <i class="fa-solid fa-chart-simple"></i>
-</div>
-        </main>
+        <!-- TWEET 2 -->
 
-        <!-- RIGHT SIDEBAR -->
-<aside class="right-sidebar">
+        <div class="tweet">
 
-    <div class="search-box">
-        <input type="text"  id="tweet-input" placeholder="What's happening?">
-    </div>
+            <div class="tweet-header">
 
-    <!-- Premium Card -->
-    <div class="premium-card">
-        <h2>Subscribe to Premium</h2>
-        <p>
-            Get rid of ads, boost your replies,
-            and unlock premium features.
-        </p>
+                <h4>Tech News Daily</h4>
 
-        <button>Subscribe</button>
-    </div>
+                <span>@TechDaily</span>
 
-    <!-- News Card -->
-    <div class="news-card">
+            </div>
 
-        <div class="news-item">
+            <p>
+                AI continues transforming software development, helping
+                developers automate repetitive tasks and improve productivity.
+            </p>
+
+            <div class="tweet-stats">
+
+                <i class="fa-regular fa-comment"></i>
+
+                <i class="fa-solid fa-retweet"></i>
+
+                <i class="fa-regular fa-heart"></i>
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <i class="fa-regular fa-bookmark"></i>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- RIGHT SIDEBAR -->
+
+    <aside class="right-sidebar">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                placeholder="Search X">
+
+        </div>
+
+        <!-- PREMIUM -->
+
+        <div class="premium-card">
+
+            <h2>Subscribe to Premium</h2>
+
+            <p>
+                Get rid of ads, boost your replies,
+                and unlock premium features.
+            </p>
+
+            <button>
+                Subscribe
+            </button>
+
+        </div>
+
+        <!-- NEWS -->
+
+        <div class="news-card">
+
             <h2>Today's News</h2>
+
+            <div class="news-item">
+                <h4>Tottenham close to signing Sandro Tonali</h4>
+                <span>Sports · Trending</span>
+            </div>
+
+            <div class="news-item">
+                <h4>Naomi Osaka stuns Wimbledon crowd</h4>
+                <span>14K Posts</span>
+            </div>
+
+            <div class="news-item">
+                <h4>New AI Tool Changes Coding</h4>
+                <span>Technology · 8K Posts</span>
+            </div>
+
         </div>
 
-        <div class="news-item">
-            <h4>Tottenham close to signing Sandro Tonali</h4>
-            <span>Trending · Sports</span>
-        </div>
+        <!-- TRENDING -->
 
-        <div class="news-item">
-            <h4>Naomi Osaka stuns Wimbledon crowd</h4>
-            <span>Sports · 14K posts</span>
-        </div>
+        <div class="trending-card">
 
-        <div class="news-item">
-            <h4>Chelsea signs Italian defender</h4>
-            <span>Sports · 21K posts</span>
-        </div>
+            <h2>Trending</h2>
 
-        <div class="news-item">
-            <h4>New AI tool revolutionizes content creation</h4>
-            <span>Technology · 8K posts</span>
-        </div>
+            <div class="trending-item">
+                <h4>#AIRevolution</h4>
+                <span>12K Posts</span>
+            </div>
 
-    </div>
+            <div class="trending-item">
+                <h4>#WebDevelopment</h4>
+                <span>18K Posts</span>
+            </div>
 
-    <!-- Trending Card -->
-    <div class="trending-card">
+            <div class="trending-item">
+                <h4>#ClimateAction</h4>
+                <span>9K Posts</span>
+            </div>
 
-        <div class="trending-item">
-            <h3>Trending</h3>
-        </div>
+            <div class="trending-item">
+                <h4>#SpaceExploration</h4>
+                <span>15K Posts</span>
+            </div>
+         <footer class="footer">
 
-        <div class="trending-item">
-            <h4>#AIRevolution</h4>
-            <span>Technology · 12K posts</span>
-        </div>
-
-        <div class="trending-item">
-            <h4>#ClimateAction</h4>
-            <span>Environment · 9K posts</span>
-        </div>
-
-        <div class="trending-item">
-            <h4>#SpaceExploration</h4>
-            <span>Science · 15K posts</span>
-        </div>
-
-    </div>
-   <footer class="footer">
     <div class="footer-links">
+
         <a href="#">About</a>
-        <a href="#">Help Center</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Privacy Policy</a>
-        <a href="#">Cookie Policy</a>
-        <a href="#">Accessibility</a>
-        <a href="#">Careers</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
         <a href="#">Developers</a>
         <a href="#">Advertising</a>
         <a href="#">Settings</a>
+
     </div>
 
-    <p>&copy; 2026 X Clone by Nonkululeko. All rights reserved.</p>
+    <p>
+        © 2026 X Clone by Nonkululeko
+    </p>
+
 </footer>
-</aside>
+        </div>
 
-    </div>
+    </aside>
+
+</div>
+
 <script src="script.js"></script>
+
 </body>
 </html>
