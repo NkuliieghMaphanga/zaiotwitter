@@ -28,19 +28,11 @@ html{
     --hover-bg:#1d1f23;
 }
 
-/* =========================
-   BODY
-========================= */
-
 body{
     background:var(--bg-color);
     color:var(--text-color);
     transition:0.3s ease;
 }
-
-/* =========================
-   CONTAINER
-========================= */
 
 .container{
     max-width:1400px;
@@ -48,10 +40,6 @@ body{
     display:flex;
     min-height:100vh;
 }
-
-/* =========================
-   SIDEBAR
-========================= */
 
 .sidebar{
     width:275px;
@@ -151,10 +139,6 @@ nav a.active{
     font-weight:bold;
 }
 
-/* =========================
-   FEED
-========================= */
-
 .feed{
     flex:1;
     border-right:1px solid var(--border-color);
@@ -240,10 +224,6 @@ nav a.active{
     background:var(--hover-bg);
 }
 
-/* =========================
-   TWEETS
-========================= */
-
 .tweet{
     padding:20px;
     border-bottom:1px solid var(--border-color);
@@ -293,10 +273,6 @@ nav a.active{
     color:var(--twitter-blue);
 }
 
-/* =========================
-   RIGHT SIDEBAR
-========================= */
-
 .right-sidebar{
     width:350px;
     padding:20px;
@@ -342,10 +318,6 @@ nav a.active{
     font-size:0.9rem;
 }
 
-/* =========================
-   FOOTER
-========================= */
-
 .footer{
     border-top:1px solid var(--border-color);
     padding:25px;
@@ -369,20 +341,12 @@ nav a.active{
     color:var(--twitter-blue);
 }
 
-/* =========================
-   TABLET
-========================= */
-
 @media(max-width:1100px){
 
     .right-sidebar{
         display:none;
     }
 }
-
-/* =========================
-   MOBILE
-========================= */
 
 @media(max-width:768px){
 

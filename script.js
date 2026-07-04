@@ -1,7 +1,3 @@
-// =========================
-// DARK MODE TOGGLE
-// =========================
-
 const themeToggle = document.getElementById("theme-toggle");
 
 if (localStorage.getItem("theme") === "dark") {
@@ -26,17 +22,9 @@ themeToggle.addEventListener("click", () => {
 
 });
 
-// =========================
-// TWEET FEATURE
-// =========================
-
 const tweetBtn = document.getElementById("tweet-btn");
 const tweetInput = document.getElementById("tweet-input");
 const tweetFeed = document.getElementById("tweet-feed");
-
-// =========================
-// CHARACTER COUNTER
-// =========================
 
 const counter = document.createElement("p");
 
@@ -65,10 +53,6 @@ if (tweetInput) {
     tweetInput.addEventListener("input", updateCounter);
 }
 
-// =========================
-// SAVE TO LOCAL STORAGE
-// =========================
-
 function saveTweets(tweets) {
     localStorage.setItem("tweets", JSON.stringify(tweets));
 }
@@ -76,10 +60,6 @@ function saveTweets(tweets) {
 function getTweets() {
     return JSON.parse(localStorage.getItem("tweets")) || [];
 }
-
-// =========================
-// CREATE TWEET ELEMENT
-// =========================
 
 function createTweetElement(tweetText) {
 
@@ -120,10 +100,6 @@ function createTweetElement(tweetText) {
     tweetFeed.prepend(tweet);
 }
 
-// =========================
-// LOAD SAVED TWEETS
-// =========================
-
 function loadTweets() {
 
     const tweets = getTweets();
@@ -135,10 +111,6 @@ function loadTweets() {
 }
 
 loadTweets();
-
-// =========================
-// POST TWEET
-// =========================
 
 function postTweet() {
 
@@ -167,19 +139,11 @@ function postTweet() {
     updateCounter();
 }
 
-// =========================
-// BUTTON CLICK
-// =========================
-
 if (tweetBtn) {
 
     tweetBtn.addEventListener("click", postTweet);
 
 }
-
-// =========================
-// ENTER KEY POST
-// =========================
 
 if (tweetInput) {
 
@@ -192,10 +156,6 @@ if (tweetInput) {
     });
 
 }
-
-// =========================
-// SIMPLE LIKE FEATURE
-// =========================
 
 document.addEventListener("click", function(e) {
 
@@ -210,10 +170,6 @@ document.addEventListener("click", function(e) {
     }
 
 });
-
-// =========================
-// WELCOME MESSAGE
-// =========================
 
 window.addEventListener("load", () => {
 
